@@ -41,15 +41,15 @@ end
 class WeaverUsenet < Formula
   desc "Unified Usenet binary downloader, repair, and extraction engine"
   homepage "https://github.com/scryer-media/weaver"
-  version "0.17.7"
+  version "0.17.8"
   license "MIT"
   RELEASE_REPO = "scryer-media/weaver"
-  RELEASE_VERSION = "0.17.7"
+  RELEASE_VERSION = "0.17.8"
   CHECKSUMS = {
-    "weaver-linux-x86_64-portable.tar.gz" => "b80c3126e845415d761653e93d39493c4cc41d0596a869d69ab6e8cb89ae84bc",
-    "weaver-linux-arm64-portable.tar.gz" => "ee45b43c87e96f828db79a658e126099de9f303c2eb2699125a4b8d474fbc53e",
-    "weaver-darwin-x86_64-portable.tar.gz" => "42bcb5d2fd055a7c19fe82ed946a3cd1eb4e12c258dccf29331f2d9572fdd5c7",
-    "weaver-darwin-arm64-portable.tar.gz" => "bdcf3a8338542488cb8c028a5582ddf46081d7ff21b7b624f53bb74294747ffd",
+    "weaver-linux-x86_64-portable.tar.gz" => "90efd94977ac9899ff0702f4127f44981c1e6f3e05ac3ee73ef929c81b1dc957",
+    "weaver-linux-arm64-portable.tar.gz" => "9851f8302993dfbe7f359185e76d818d87e39aef2563d20603c64eb44bb90e6e",
+    "weaver-darwin-x86_64-portable.tar.gz" => "3b8c1960c59e4a0e1ab4cca99aef5e2f8fa8b8347f59f0ded819c9477e777f86",
+    "weaver-darwin-arm64-portable.tar.gz" => "6e28719f5c15a014b40ea741ca6131cb09dab668ccb8eddc40569a3aa24f2d0e",
   }.freeze
   SELECTED_OS = WeaverUsenetReleaseSelection.current_os
   SELECTED_ARCH = WeaverUsenetReleaseSelection.current_arch
